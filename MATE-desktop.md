@@ -10,4 +10,5 @@ Yes. It doesn't come with Marco (metacity-2) theme, but it will be added and bas
 `$ gsettings set org.mate.session.required-components windowmanager metacity`
 
 **2. Still unfinished**
+
 Help me finding bugs/glitches in MATE panel styling at Issues tab.
