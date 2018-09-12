@@ -13,3 +13,5 @@ sudo add-apt-repository ppa:ubuntu-desktop/gnome-3-24`
 2. Update repostiory `sudo apt update`
 
 3. Run `sudo apt dist-upgrade` to upgrade gnome3 packages.
+
+4. Install this theme and enable it on `gnome-tweak-tool` and make sure User Themes shell extension is installed/enabled for gnome-shell theme.
