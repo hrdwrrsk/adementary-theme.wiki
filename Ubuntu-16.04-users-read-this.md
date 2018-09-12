@@ -3,10 +3,9 @@
 _**Warning: Don't use it with Unity7 desktop!**_
 
 1. Add this PPA:
-
-`# gnome3-staging ppa (Important): `
-`sudo add-apt-repository ppa:gnome3-team/gnome3-staging``
-`# Gtk 3.22 xenial backports: `
+- gnome3-staging ppa (Important):
+`sudo add-apt-repository ppa:gnome3-team/gnome3-staging`
+- Gtk 3.22 xenial backports:
 `sudo add-apt-repository ppa:ubuntu-desktop/gnome-3-24`
 
 2. Update repostiory `sudo apt update`
