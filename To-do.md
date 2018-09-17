@@ -1,7 +1,7 @@
 **Upcoming stuff**
 - Add metacity-2 theme for complex MATE support
-- Firefox userChrome.css theme (extras)
-- Chrome theme (extras)
+- New color for light variant, reducing lightness by 20% (or slightly darken headerbar bg in light variant)
+- Remove bottom lines in titlebar (seems great but currently I like this current thing.)
 
 **Future, Re-evaluated stuff or maybe undecided**
 - Use meson buildsystem (again)
@@ -10,3 +10,5 @@
 - Desktop wallpaper (need design, extras)
 - Kvantum theme for Qt apps (not KDE)
 - VLC skin (extras)
+- Firefox userChrome.css theme (extras)
+- Chrome theme (extras)
