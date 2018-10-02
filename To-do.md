@@ -1,17 +1,19 @@
 **Upcoming, stuff**
-- ~~Backport nautilus 3.30 pathbar style to nautilus 3.22-3.28 (inspired by this [theme](https://github.com/monday15/lounge))~~ **Cancelled.**
-- Ubuntu 18.10 support, might be "challenging" since Ubuntu 18.10 uses GNOME 3.30 but Nautilus is 3.26 (because desktop icons)
-- ~~Change typography (again) in GNOME shell theme to Noto Sans (Display), Overpass (again), or stick with Cantarell.~~ Switched to Source Sans Pro.
+- none.
 
 **Future, Re-evaluated stuff or maybe undecided**
-- Redesign OSD style in Gtk3
+- Ubuntu 18.10 support, might be "challenging" since Ubuntu 18.10 uses GNOME 3.30 but Nautilus is 3.26 (because desktop icons)
+- Background-image will be used as 'masks' for button widgets
+- Redesign OSD toolbar style in Gtk3
+- Replace real screenshot with visual mockup as theme presentation
+- Adaptive widgets size (?) (cons: may cause some problems e.g blurry assets)
 - Add metacity-2 theme for complex MATE support
 - Remove bottom lines in titlebar (seems great but currently I like this current thing.)
 - Use meson buildsystem (again)
 - Cinnamon theme
 - LXDE or Raspberry Pi's PIXEL desktop support
 - Desktop wallpaper (need design, extras)
-- Kvantum theme for Qt apps (not KDE)
+- ~~Kvantum theme for Qt apps (not KDE)~~ Cancelled.
 - VLC skin (extras)
 - Firefox userChrome.css theme (extras)
 - ~~Chrome theme (extras)~~ **Cancelled.**
