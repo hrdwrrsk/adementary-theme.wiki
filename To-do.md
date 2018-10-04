@@ -1,5 +1,5 @@
 **Upcoming, stuff**
-- none.
+- Thunar (Gtk2) styling (but gtk2 toolbar widget styling needs to reworked first)
 
 **Future, Re-evaluated stuff or maybe undecided**
 - Ubuntu 18.10 support, might be "challenging" since Ubuntu 18.10 uses GNOME 3.30 but Nautilus is 3.26 (because desktop icons)
