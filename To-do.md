@@ -1,4 +1,4 @@
-**Upcoming, stuff**
+**Upcoming stuff**
 - Thunar (Gtk2) styling (but gtk2 toolbar widget styling needs to reworked first)
 
 **Future, Re-evaluated stuff or maybe undecided**
