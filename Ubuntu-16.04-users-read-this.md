@@ -4,10 +4,10 @@ _**Warning: Don't use it with Unity7 desktop!**_
 
 1. Add this PPA:
 - gnome3-staging ppa (Important):
-`sudo add-apt-repository ppa:gnome3-team/gnome3-staging`
+> `sudo add-apt-repository ppa:gnome3-team/gnome3-staging`
 
 - sassc ppa (sassc is NOT AVAILABLE in Ubuntu 16.04 repository)
-`sudo add-apt-repository ppa:fossfreedom/arc-gtk-theme-daily` (Arc theme ppa, but it has sassc and libsass package for 16.04)
+> `sudo add-apt-repository ppa:fossfreedom/arc-gtk-theme-daily` **(Arc theme ppa, but it has sassc and libsass package for 16.04)**
 
 2. Update repostiory `sudo apt update`
 3. Install `sassc`
