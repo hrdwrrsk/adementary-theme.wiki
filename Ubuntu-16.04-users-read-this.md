@@ -9,7 +9,8 @@ _**Warning: Don't use it with Unity7 desktop!**_
 - sassc ppa (sassc is NOT AVAILABLE in Ubuntu 16.04 repository)
 > `sudo add-apt-repository ppa:fossfreedom/arc-gtk-theme-daily` **(Arc theme ppa, but it has sassc and libsass package for 16.04)**
 
-2. Update repostiory `sudo apt update`
+2. Update repostiory 
+> `sudo apt update`
 3. Install `sassc`
 > `sudo apt install sassc` 
 4. Run `sudo apt dist-upgrade` to upgrade gnome3 packages.
