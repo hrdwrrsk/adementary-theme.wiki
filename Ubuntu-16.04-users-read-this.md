@@ -10,8 +10,10 @@ _**Warning: Don't use it with Unity7 desktop!**_
 `sudo add-apt-repository ppa:fossfreedom/arc-gtk-theme-daily` (Arc theme ppa, but it has sassc and libsass package for 16.04)
 
 2. Update repostiory `sudo apt update`
-3. Run `sudo apt dist-upgrade` to upgrade gnome3 packages.
-4. Install this theme and activate it on `gnome-tweak-tool` and make sure User Themes shell extension is installed/enabled for gnome-shell theme.
+3. Install `sassc`
+> `sudo apt install sassc` 
+4. Run `sudo apt dist-upgrade` to upgrade gnome3 packages.
+5. Install this theme and activate it on `gnome-tweak-tool` and make sure User Themes shell extension is installed/enabled for gnome-shell theme.
 
 **Some Additional Notes**
 - This trick also affects for Xubuntu 16.04 users, but upgrade libgtk-3.0 package only. However, Xubuntu 16.04 still use Thunar filemanager Gtk2 version, which is not supported but I will rework gtk2 menubar/toolbar styling first before I making a Thunar gtk2 theming
