@@ -6,6 +6,9 @@ _**Warning: Don't use it with Unity7 desktop!**_
 - gnome3-staging ppa (Important):
 `sudo add-apt-repository ppa:gnome3-team/gnome3-staging`
 
+- sassc ppa (sassc is NOT AVAILABLE in Ubuntu 16.04 repository)
+`sudo add-apt-repository ppa:fossfreedom/arc-gtk-theme-daily` (Arc theme ppa, but it has sassc and libsass package for 16.04)
+
 2. Update repostiory `sudo apt update`
 3. Run `sudo apt dist-upgrade` to upgrade gnome3 packages.
 4. Install this theme and activate it on `gnome-tweak-tool` and make sure User Themes shell extension is installed/enabled for gnome-shell theme.
