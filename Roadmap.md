@@ -6,5 +6,5 @@
 - Update **pseudo-HiDPI** version, along with introduction of 2x-scaled `xfwm4` theme
 
 - ### **Extras!** Extras will be introduced, and it contains:
-- ** Tetra-Alternates**: Alt version of xfwm4 theme featuring elementary-style minimize/maximize button and use application icon instead of hamburger menu for xfwm4 menu button. Also alt. plank theme with Pantheon/elementary default style
+- **Tetra-Alternates**: Alt version of xfwm4 theme featuring elementary-style minimize/maximize button and use application icon instead of hamburger menu for xfwm4 menu button. Also alt. plank theme with Pantheon/elementary default style
 - **Tetralite**: reduced version, with headerbar gradients and various visual effects removed 
