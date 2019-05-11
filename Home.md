@@ -1,1 +1,1 @@
-Welcome to the tetra-gtk-theme wiki!
+Welcome to the adementary-theme wiki!
